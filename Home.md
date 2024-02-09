@@ -1,6 +1,6 @@
-# TECH Robin Elseman
+# Tech Robin Elseman
 
-## 05-02-2024
+## Week 1; les 1
 
 -Repository aangemaakt
 
@@ -12,7 +12,7 @@ Mijn strategie:
 - Elke dag een paar keer noteren wat ik heb gedaan op die dag met behulp van lijstjes.
 
 
-## 06-02-2024
+## Week 1; les 2
 
 Wat komt er allemaal in de README:
 - Samenvatting project
@@ -23,7 +23,7 @@ Wat komt er allemaal in de README:
 - Libraries
 - License
 
-## 09-02-2024
+## Week 1; les 3 & les 4
 
 ### Les 1
 
