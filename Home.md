@@ -1,6 +1,7 @@
 # Tech Robin Elseman
 
-## Week 1; les 1
+## Week 1
+### les 1
 
 -Repository aangemaakt
 
@@ -12,7 +13,8 @@ Mijn strategie:
 - Elke dag een paar keer noteren wat ik heb gedaan op die dag met behulp van lijstjes.
 
 
-## Week 1; les 2
+## Week 1
+### les 2
 
 Wat komt er allemaal in de README:
 - Samenvatting project
@@ -23,9 +25,12 @@ Wat komt er allemaal in de README:
 - Libraries
 - License
 
-## Week 1; les 3 & les 4
+## Week 1
+### les 3 en les 4
 
 ### Les 1
 
 Wat heb ik deze les gedaan:
 - Oefenen met JavaScript
+
+## Week 3
