@@ -12,8 +12,6 @@ Gebruik van (Git)Hub:
 Mijn strategie:
 - Elke dag een paar keer noteren wat ik heb gedaan op die dag met behulp van lijstjes.
 
-
-## Week 1
 ### les 2
 
 Wat komt er allemaal in de README:
@@ -25,7 +23,6 @@ Wat komt er allemaal in de README:
 - Libraries
 - License
 
-## Week 1
 ### les 3 en les 4
 
 ### Les 1
